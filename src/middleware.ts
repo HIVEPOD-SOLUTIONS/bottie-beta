@@ -49,6 +49,7 @@ const RATE_LIMITS: { path: string; windowMs: number; max: number }[] = [
   { path: "/api/investments",      windowMs: 60_000, max: 30  },
   { path: "/api/swap-quote",       windowMs: 60_000, max: 30  },
   { path: "/api/prices",           windowMs: 60_000, max: 60  }, // ticker polls every 30s; cached server-side
+  { path: "/api/app-version",      windowMs: 60_000, max: 30  }, // public; the app asks once per launch/resume
   { path: "/api/cryptorefills",    windowMs: 60_000, max: 60  }, // Phase 1 creates a real upstream order
   { path: "/api/stocks/trade",     windowMs: 60_000, max: 10  }, // real trades on the shared Backpack account
   { path: "/api/stocks/withdraw",  windowMs: 60_000, max: 5   },

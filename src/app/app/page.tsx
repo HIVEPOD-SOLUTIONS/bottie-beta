@@ -40,7 +40,8 @@ type Tab = "bills" | "investments" | "business" | "payments" | "banking" | "chat
 const TABS: { key: Tab; label: string; icon: string }[] = [
   { key: "bills",       label: "Bills",   icon: "🧾" },
   { key: "investments", label: "Invest",  icon: "📈" },
-  { key: "business",    label: "Business", icon: "🏢" },
+  // Business tab hidden on the web for now (BusinessScreen, the API and /audit/[id] are kept).
+  // { key: "business",    label: "Business", icon: "🏢" },
   { key: "banking",     label: "Banking", icon: "🏦" },
   { key: "payments",    label: "History", icon: "💳" },
   { key: "chat",        label: "Chat",    icon: "💬" },
