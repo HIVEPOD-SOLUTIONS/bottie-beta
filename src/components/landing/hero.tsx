@@ -283,7 +283,7 @@ export function HeroSection() {
         transition={{ duration: 0.6 }}
         className="absolute inset-x-0 top-0 flex justify-center pt-6">
         <div className="relative inline-block">
-          <img src="/Bluvfiv2.jpg" alt="Bluvfi" className="h-12 w-12 rounded-full object-cover" />
+          <img src="/bluvfi-christmas.png" alt="Bluvfi" className="h-12 w-12 rounded-full object-cover" />
         </div>
       </motion.div>
 

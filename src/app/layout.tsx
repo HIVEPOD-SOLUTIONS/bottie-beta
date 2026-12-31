@@ -10,8 +10,8 @@ export const metadata: Metadata = {
     "Pay bills, invest in assets, and manage your finances with an AI assistant. Powered by Circle and Arc.",
   manifest: "/manifest.json",
   icons: {
-    icon: "/Bluvfiv2.jpg",
-    apple: "/Bluvfiv2.jpg",
+    icon: "/bluvfi-christmas.png",
+    apple: "/bluvfi-christmas.png",
   },
   openGraph: {
     title: "Bluvfi — Your AI Finance Assistant",
@@ -58,7 +58,7 @@ export default function RootLayout({
         <div className="desktop-blocker pointer-events-none fixed inset-0 z-[9999] hidden flex-col items-center justify-center bg-cream px-8 md:flex">
           <div className="flex w-full max-w-sm flex-col items-center gap-6 text-center">
             {/* Logo */}
-            <img src="/Bluvfiv2.jpg" alt="Bluvfi" className="h-16 w-16 rounded-2xl object-cover shadow-lg" />
+            <img src="/bluvfi-christmas.png" alt="Bluvfi" className="h-16 w-16 rounded-2xl object-cover shadow-lg" />
 
             {/* Heading */}
             <div>
