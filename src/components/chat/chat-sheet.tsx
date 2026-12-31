@@ -730,7 +730,7 @@ export function ChatSheet({ visible }: ChatSheetProps) {
               className="transition-opacity hover:opacity-60"
             >
               <div className="relative">
-                <img src="/Bluvfiv2.jpg" alt="Bluvfi" className="h-8 w-8 rounded-full object-cover" />
+                <img src="/bluvfi-christmas.png" alt="Bluvfi" className="h-8 w-8 rounded-full object-cover" />
               </div>
             </button>
           </div>
